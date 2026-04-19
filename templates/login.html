@@ -1,0 +1,30 @@
+<form method="POST" onsubmit="return validateLogin()">
+  <input type="email" name="email" id="email" placeholder="Email">
+  <span id="emailError"></span>
+
+  <input type="password" name="password" id="password" placeholder="Password">
+  <span id="passwordError"></span>
+
+  {% if error %}
+    <p style="color:red">{{ error }}</p>
+  {% endif %}
+
+  <button type="submit">Login</button>
+</form>
+
+<script src="/static/js/validation.js"></script>
+<form method="POST" onsubmit="return validateLogin()">
+  <input type="email" name="email" id="email" placeholder="Email">
+  <span id="emailError"></span>
+
+  <input type="password" name="password" id="password" placeholder="Password">
+  <span id="passwordError"></span>
+
+  {% if error %}
+    <p style="color:red">{{ error }}</p>
+  {% endif %}
+
+  <button type="submit">Login</button>
+</form>
+
+<script src="/static/js/validation.js"></script>
